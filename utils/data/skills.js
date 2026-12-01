@@ -1,0 +1,20 @@
+export const skillsData = [
+  'React',
+  'Next JS',
+  'Node JS',
+  'TypeScript',
+  'Javascript',
+  'Tailwind',
+  'Bootstrap',
+  'MaterialUI',
+  'PostgreSQL',
+  'MongoDB',
+  'FastAPI',
+  'Playwright',
+  'Postman',
+  'Git',
+  'HTML',
+  'CSS',
+  'C',
+  'C++'
+]
